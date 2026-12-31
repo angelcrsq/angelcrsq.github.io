@@ -1,1 +1,1 @@
-<a href="angelcrsq.github.io">angelcrsq.github.io</a>
+<a href="https://angelcrsq.github.io/" target="_blank">angelcrsq.github.io</a>
